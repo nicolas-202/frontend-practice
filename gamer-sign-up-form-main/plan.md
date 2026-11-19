@@ -36,12 +36,11 @@ Checklist personal. Marca cada casilla cuando lo hayas **probado en el navegador
 
 ## Sesión 2 — CSS base y layout
 
-- [ ] Fuentes (Orbitron + JetBrains Mono)
-- [ ] Variables de color de `style-guide.md`
-- [ ] Clase `.sr-only` (visualmente oculta, accesible para lectores)
-- [ ] Reset / estilos base
+- [x] Fuentes (Orbitron + JetBrains Mono)
+- [x] Variables de color de `style-guide.md`
+- [x] Reset / estilos base
 - [ ] Layout de dos columnas y comportamiento responsive
-- [ ] Patrón de fondo (¿toda la página o una columna?)
+- [ ] Patrón de fondo: solo en desktop (media query), detrás de la tarjeta
 
 ## Sesión 3 — Estados visuales
 
