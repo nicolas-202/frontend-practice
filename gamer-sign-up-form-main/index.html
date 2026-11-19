@@ -6,110 +6,135 @@
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
 
-  <title>Frontend Mentor | Gamer sign-up form</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <title>frontend mentor | gamer sign-up form</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="main-container">
+    <div class="column">
+      <div class="logo-container">
+        <img src="assets/images/logo.svg" alt="NEONCORE">
+        <h1><span aria-hidden="true">// </span>join the nexus</h1>
+        <p class="primary-text">initialize your neoncore identity</p>
+      </div>
+      <div class="states-container">
+        <div class="horizontal-container">
+          <div class="operator">
+            <p class="primary-text">operator id</p>
+            <p class="outstanding-text">unassigned</p>
+          </div>
+          <p class="primary-text">0/5 ready</p>
+        </div>
+        <dl>
+          <div>
+            <dt>callsign</dt>
+            <dd>pending</dd>
+          </div>
+          <div>
+            <dt>email</dt>
+            <dd>pending</dd>
+          </div>
+          <div>
+            <dt>password</dt>
+            <dd>pending</dd>
+          </div>
+          <div>
+            <dt>confirm</dt>
+            <dd>pending</dd>
+          </div>
+          <div>
+            <dt>terms</dt>
+            <dd>required</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+    <div class="column form-column">
+      <img src="assets/images/pattern-backdrop.svg" alt="">
+      <div class="form-card">
+        <div class="form-view">
+          <div class="horizontal-container">
+            <h2 class="primary-text">new operator</h2>
+            <p class="secondary-text">all fields required</p>
+          </div>
 
-  <!-- Brand column starts -->
+          <form>
 
-  <!-- NEONCORE logo -->
+            <div class="input-div">
+              <label for="callsign"><span aria-hidden="true">> </span>callsign</label>
+              <input type="text" id="callsign" name="callsign" autocomplete="nickname" class="text-input" minlength="3" required placeholder="e.g vortex_07" aria-describedby="callsign-hint callsign-error">
+              <p class="secondary-text" id="callsign-hint">3-20 characters: letters, numbers, _ or -</p>
+              <p class="error-text" id="callsign-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Use at least 3 characters</p> 
+            </div>
+            
+            
+            <div class="input-div">
+              <label for="email"><span aria-hidden="true">> </span>email</label>
+              <input type="email" id="email" name="email" autocomplete="email" class="text-input" required placeholder="you@example.com" aria-describedby="email-error">
+              <p class="error-text" id="email-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Enter a valid email, like you@example.com</p> 
+            </div>
+            
+            
+            <div class="input-div">
+              <label for="password"><span aria-hidden="true">> </span>password</label>
+              <div class="password-group">
+                <input type="password" id="password" name="password" autocomplete="new-password" class="text-input" required aria-describedby="password-hint password-error">
+                <button class="toggle-button" type="button" aria-label="Show password"><img src="assets/images/icon-eye.svg" alt=""></button>
+              </div>
+              <div class="progress-container">
+                <div class="progress-bar info-bar" aria-hidden="true">
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                </div>
+                <div class="hint-password-container">
+                  <p class="secondary-text" id="password-hint">at least 8 characters</p>
+                  <p class="error-text" id="password-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Use at least 8 characters</p> 
+                  <p class="password-message info-bar">Weak</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="input-div">
+              <label for="confirm"><span aria-hidden="true">> </span>confirm password</label>
+              <div class="password-group">
+                <input type="password" id="confirm" name="confirm" autocomplete="new-password" class="text-input" required aria-describedby="confirm-error">
+                <button class="toggle-button" type="button" aria-label="Show password"><img src="assets/images/icon-eye.svg" alt=""></button>
+              </div>
+              <p class="error-text" id="confirm-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Passwords don't match</p>
+            </div>
 
-  // Join the nexus
-  Initialize your NEONCORE identity
+            <div class="input-div">
+              <div class="checkbox-input">
+                <input type="checkbox" required id="checkbox" name="terms" aria-describedby="checkbox-error">
+                <label for= "checkbox" class="primary-text">i accept the <a href="#">terms</a> and <a href="#">privacy policy</a></label>
+                <p class="error-text" id="checkbox-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Accept the terms to continue</p> 
+              </div>
+            </div>
+            
+            <div class="button-div">
+              <button type="submit" class="primary-button">initialize account</button>
+              <p class="primary-text"> already an operator <a href="#">log in</a></p>
+            </div>
+          </form>
+        </div>
+        <div class="success-view" hidden>
+          <img src="assets/images/icon-hex-check.svg" alt="">
+          <div class="success-content">
+            <h2 class="outstanding-text" id="success-title"><span aria-hidden="true">// </span>Handshake complete</h2>
+            <p class="primary-text">Operator <span class="lime-text" id="success-callsign"> </span> provisioned. Your account is ready.</p>
+            <a href="#" class="primary-button">Continue to log in</a>
+          </div>
+        </div>
+      </div>
 
-  <!-- Operator ID readout (on tablet and mobile it becomes a one-line strip: Operator ID + callsign) -->
-  Operator ID
-  <!-- Dynamic: ready count, then "Provisioned" after success -->
-  [0]/5 ready
-  <!-- Dynamic: "Unassigned" until the callsign is valid, then the callsign -->
-  Unassigned
-
-  Callsign
-  Email
-  Password
-  Confirm
-  Terms
-
-  <!-- Dynamic: row statuses -->
-  Pending
-  Required
-  OK
-  Locked
-
-  <!-- Dynamic: fault codes shown on a row when its field has an error -->
-  Missing
-  Too short
-  Too long
-  Bad character
-  Malformed
-  Mismatch
-
-  <!-- Brand column ends -->
-
-  <!-- Sign-up form starts -->
-
-  New operator
-  All fields required
-  <!-- Mobile -->
-  All required
-
-  > Callsign
-  e.g. Vortex_07
-  3–20 characters: letters, numbers, _ or -
-  Enter a callsign
-  Use at least 3 characters
-  Use 20 characters or fewer
-  Use letters, numbers, _ or - only
-
-  > Email
-  you@example.com
-  Enter your email
-  Enter a valid email, like you@example.com
-
-  > Password
-  <!-- Show / hide password button -->
-  At least 8 characters
-  <!-- Dynamic: password strength -->
-  Weak
-  Fair
-  Good
-  Strong
-  Enter a password
-  Use at least 8 characters
-
-  > Confirm password
-  <!-- Show / hide password button -->
-  Confirm your password
-  Passwords don't match
-
-  I accept the Terms and Privacy Policy.
-  Accept the terms to continue
-
-  Initialize account
-  <!-- Loading -->
-  Transmitting_
-
-  Already an operator? Log in
-
-  <!-- Sign-up form ends -->
-
-  <!-- Success view starts -->
-
-  // Handshake complete
-  Operator [callsign] provisioned. Your account is ready.
-  Continue to log in
-
-  <!-- Success view ends -->
-
+      
+    </div>
+  </div>
   <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-    Coded by <a href="#">Your Name Here</a>.
+    challenge by <a href="https://www.frontendmentor.io?ref=challenge">frontend mentor</a>.
+    coded by <a href="#">nicolas gonzalez giraldo</a>.
   </footer>
 </body>
 </html>
