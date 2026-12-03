@@ -2,7 +2,7 @@
 
 Checklist personal. Marca cada casilla cuando lo hayas **probado en el navegador**, no solo escrito.
 
-## Sesión 1 — HTML semántico y accesible (en curso)
+## Sesión 1 — HTML semántico y accesible ✅
 
 - [x] Estructura de dos columnas
 - [x] `dl` con pares nombre / estado
@@ -20,31 +20,68 @@ Checklist personal. Marca cada casilla cuando lo hayas **probado en el navegador
 - [x] Quitar `action=""` del `<form>`
 - [x] `alt` del logo = marca ("NEONCORE")
 - [x] 4 segmentos en la barra
-- [ ] `aria-hidden="true"` en la barra
-- [ ] Fila para hint/error + palabra (la barra aparte)
+- [x] `aria-hidden="true"` en la barra
+- [x] Fila para hint/error + palabra (la barra aparte)
 - [ ] Ocultar el hint cuando hay error (el diseño lo reemplaza)
-- [ ] Estado vacío: barra y palabra ocultas (devolver el `hidden` a la palabra)
+- [ ] Estado vacío: ocultar solo la palabra (la barra sí se ve, en neutral-700)
 - [x] `name` en todos los inputs
 - [x] `autocomplete` en los inputs
 - [x] Quitar `maxlength` (la validación avisará)
-- [ ] `[hidden] { display: none !important }` en el CSS (o `hidden` dejará de ocultar)
+- [x] `[hidden] { display: none !important }` en el CSS (o `hidden` dejará de ocultar)
 - [x] Envolver header + form para poder ocultarlos juntos
 - [x] Bloque de éxito dentro de la tarjeta (oculto)
-- [ ] `id` en el span del callsign del éxito (`success-callsign`)
-- [ ] Quitar `autocomplete="off"` del checkbox (error del validador)
-- [ ] Revalidar con el validador (0 errores)
+- [x] `id` en el span del callsign del éxito (`success-callsign`)
+- [x] Quitar `autocomplete="off"` del checkbox (error del validador)
+- [x] Revalidar con el validador (0 mensajes)
 
-## Sesión 2 — CSS base y layout
+## Sesión 2 — CSS base y layout ✅
 
 - [x] Fuentes (Orbitron + JetBrains Mono)
 - [x] Variables de color de `style-guide.md`
 - [x] Reset / estilos base
-- [ ] Layout de dos columnas y comportamiento responsive
-- [ ] Patrón de fondo: solo en desktop (media query), detrás de la tarjeta
+- [x] Layout de dos columnas y comportamiento responsive
+- [x] Patrón de fondo: solo en desktop (media query), detrás de la tarjeta
+
+## Componentes
+
+- [x] Campos: `.input-div` + `.text-input` (fondo, borde, color, foco, placeholder)
+- [x] Hint y mensaje de error (con icono)
+- [x] Botón principal (hover y foco incluidos; la sombra difusa es decisión propia)
+- [x] Cabecera de la tarjeta + línea separadora
+- [x] Grupo de contraseña + botón del ojo (colocado en absoluto, foco hacia dentro)
+- [ ] Barra de fuerza: geometría hecha; faltan los 4 niveles y la fila hint/etiqueta
+- [ ] Checkbox de términos
+- [ ] Esquinas lima de la tarjeta (arriba-izquierda y abajo-derecha)
+- [ ] Columna izquierda (opcional según el README)
+- [ ] Vista de éxito
+
+## Notas para retomar (revisión del 3 dic)
+
+Medidas sacadas de los diseños:
+
+- Cabecera de la tarjeta: 12px / 16px, `0.16em`, título en `neutral-50`; línea a 12px del texto, color `neutral-700`.
+- Tarjeta: contenido a 40px del borde (hoy hay 32px de padding).
+- Barra: 4px de alto, 4px de separación, 4 segmentos iguales. Inactivo `neutral-700`; 1 = `red-400`, 2 = `amber-400`, 3 y 4 = `lime-500`.
+- Estado de error: borde del input en `red-400`, el hint se sustituye por el mensaje; la barra y la etiqueta siguen visibles.
+
+Responsive pendiente:
+
+- Mobile: la cabecera dice "all required" (texto distinto), "0/5 ready" va junto al logo y la lista `dl` se oculta.
+
+Pendiente / a corregir:
+
+- [ ] `h2` (styles.css línea 52): falta una coma → `'JetBrains Mono', monospace`. Sin ella la declaración es inválida y el h2 sigue en Orbitron.
+- [ ] El `h2` global ahora es 12px: la vista de éxito necesitará su propia regla (Orbitron 24px).
+- [ ] `.text-input` volvió a `padding: 8px` → mide ~42px y el texto empieza a 8px. Probar `12px 16px`.
+- [ ] `.password-group .text-input`: `padding-right: 56px` para que el texto no pase bajo el ojo.
+- [ ] `.hint-password-container`: `display: flex`, `justify-content: space-between`, `align-items: center`.
+- [ ] `.password-message`: 12px, mayúsculas, `0.16em`, color según el nivel.
+- [ ] `font-weight: 700` en el `h2` de la cabecera (el `h1, h2` global pone 800).
+- [ ] Hover del input: `neutral-300` en vez de `neutral-400` (medido en el diseño).
 
 ## Sesión 3 — Estados visuales
 
-- [ ] Hover, focus-visible
+- [x] Hover, focus-visible (inputs, botón, ojo y enlaces)
 - [ ] Error (borde, icono, mensaje)
 - [ ] Válido (tick)
 - [ ] Barra de fuerza (4 niveles)
