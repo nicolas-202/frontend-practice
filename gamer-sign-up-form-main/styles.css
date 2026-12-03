@@ -295,6 +295,15 @@ input:focus-visible, .primary-button:focus-visible , a:focus-visible{
     gap: 16px;
     justify-content: flex-start;
 }
+
+input[aria-invalid='true']{
+    border-color: var(--red-400);
+}
+
+.checkbox-input-field[aria-invalid='true']:not(:focus-visible){
+    outline: 2px solid var(--red-400);
+    outline-offset: 2px;
+}
 @media (min-width: 900px){
     .form-column{
         background-image: url(assets/images/pattern-backdrop.svg);
