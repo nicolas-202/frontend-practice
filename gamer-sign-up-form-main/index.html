@@ -82,7 +82,7 @@
             <div class="input-div">
               <label for="password"><span aria-hidden="true">> </span>password</label>
               <div class="password-group">
-                <input type="password" id="password" name="password" autocomplete="new-password" class="text-input" required aria-describedby="password-hint password-error">
+                <input type="password" id="password" name="password" autocomplete="new-password" class="text-input password-input" required aria-describedby="password-hint password-error">
                 <button class="toggle-button" type="button" aria-label="Show password"><img src="assets/images/icon-eye.svg" alt=""></button>
               </div>
               <div class="progress-container">
@@ -95,7 +95,7 @@
                 <div class="hint-password-container">
                   <p class="secondary-text" id="password-hint">at least 8 characters</p>
                   <p class="error-text" id="password-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Use at least 8 characters</p> 
-                  <p class="password-message info-bar">Weak</p>
+                  <p class="password-message info-bar" hidden>Weak</p>
                 </div>
               </div>
             </div>
@@ -103,7 +103,7 @@
             <div class="input-div">
               <label for="confirm"><span aria-hidden="true">> </span>confirm password</label>
               <div class="password-group">
-                <input type="password" id="confirm" name="confirm" autocomplete="new-password" class="text-input" required aria-describedby="confirm-error">
+                <input type="password" id="confirm" name="confirm" autocomplete="new-password" class="text-input password-input" required aria-describedby="confirm-error">
                 <button class="toggle-button" type="button" aria-label="Show password"><img src="assets/images/icon-eye.svg" alt=""></button>
               </div>
               <p class="error-text" id="confirm-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Passwords don't match</p>
@@ -123,7 +123,7 @@
             </div>
           </form>
         </div>
-        <div class="success-view" hidden >
+        <div class="success-view" hidden>
           <img src="assets/images/icon-hex-check.svg" alt="">
           <div class="success-content">
             <h2 class="outstanding-text" id="success-title"><span aria-hidden="true">// </span>Handshake complete</h2>

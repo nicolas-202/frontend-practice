@@ -223,6 +223,61 @@ input:focus-visible, .primary-button:focus-visible , a:focus-visible{
     flex: 1;
     background: var(--neutral-700);
 }
+
+.password-input{
+    padding-right: 48px;
+}
+
+.success-view h2{
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.04em;
+    margin: 0;
+}
+
+.hint-password-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.password-message{
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.16em;
+    flex-shrink: 0;
+}
+
+.level-weak > .progress-bar div:first-child{
+    background-color: var(--red-400);
+}
+.level-weak > .hint-password-container > .password-message{
+    color: var(--red-400);
+}
+
+.level-fair > .progress-bar div:nth-child(-n + 2){
+    background-color: var(--amber-400);
+}
+.level-fair > .hint-password-container > .password-message{
+    color: var(--amber-400);
+}
+
+.level-good > .progress-bar div:nth-child(-n + 3){
+    background-color: var(--lime-500);
+}
+.level-good > .hint-password-container > .password-message{
+    color: var(--lime-500);
+}
+
+.level-strong > .progress-bar div:nth-child(-n + 4){
+    background-color: var(--lime-500);
+}
+.level-strong > .hint-password-container > .password-message{
+    color: var(--lime-500);
+}
 @media (min-width: 900px){
     .form-column{
         background-image: url(assets/images/pattern-backdrop.svg);
