@@ -33,6 +33,7 @@ body{
     font-size: 16px;
     margin: 0;
     line-height: 1.5;
+    overflow-x: clip;
 }
 
 h1, h2{
@@ -320,10 +321,26 @@ input[aria-invalid='true']{
 }
 @media (min-width: 900px){
     .form-column{
+        position: relative;
+    }
+
+    .form-card{
+        position: relative;
+        z-index: 1;
+    }
+    .form-column::before{
+        content: "";
+        position: absolute;
+        height: 960px;
+        width: 960px;
         background-image: url(assets/images/pattern-backdrop.svg);
-        background-size:cover;
+        background-size:960px 960px;
         background-repeat: no-repeat;
-        background-position: 50%;
+        top: 50%;
+        transform: translateY(-50%);
+        left: 10%;
+        z-index: 0;
+        pointer-events: none;
     }
     .main-container{
         grid-template-columns: 1fr 1fr;
