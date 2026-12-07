@@ -19,7 +19,7 @@
     <div class="column">
       <div class="logo-container">
         <img src="assets/images/logo.svg" alt="NEONCORE">
-        <h1><span aria-hidden="true">// </span>join the nexus</h1>
+        <h1><span aria-hidden="true" class="lime-text">// </span>join the nexus</h1>
         <p class="primary-text">initialize your neoncore identity</p>
       </div>
       <div class="states-container">
@@ -56,7 +56,7 @@
     </div>
     <div class="column form-column">
       <div class="form-card">
-        <div class="form-view" hidden>
+        <div class="form-view">
           <div class="horizontal-container">
             <h2>new operator</h2>
             <p class="secondary-text">all fields required</p>
@@ -65,7 +65,7 @@
           <form>
 
             <div class="input-div">
-              <label for="callsign"><span aria-hidden="true">> </span>callsign</label>
+              <label for="callsign"><span aria-hidden="true" class="lime-text">> </span>callsign</label>
               <input type="text" id="callsign" name="callsign" autocomplete="nickname" class="text-input" minlength="3" required placeholder="e.g vortex_07" aria-describedby="callsign-hint callsign-error">
               <p class="secondary-text" id="callsign-hint">3-20 characters: letters, numbers, _ or -</p>
               <p class="error-text" id="callsign-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Use at least 3 characters</p> 
@@ -73,14 +73,14 @@
             
             
             <div class="input-div">
-              <label for="email"><span aria-hidden="true">> </span>email</label>
+              <label for="email"><span aria-hidden="true" class="lime-text">> </span>email</label>
               <input type="email" id="email" name="email" autocomplete="email" class="text-input" required placeholder="you@example.com" aria-describedby="email-error">
               <p class="error-text" id="email-error" hidden><img src="assets/images/icon-alert.svg" alt=""> Enter a valid email, like you@example.com</p> 
             </div>
             
             
             <div class="input-div">
-              <label for="password"><span aria-hidden="true">> </span>password</label>
+              <label for="password"><span aria-hidden="true" class="lime-text">> </span>password</label>
               <div class="password-group">
                 <input type="password" id="password" name="password" autocomplete="new-password" class=" password-input" required aria-describedby="password-hint password-error">
                 <button class="toggle-button" type="button" aria-label="Show password"><img src="assets/images/icon-eye.svg" alt=""></button>
@@ -102,7 +102,7 @@
             </div>
             
             <div class="input-div">
-              <label for="confirm"><span aria-hidden="true">> </span>confirm password</label>
+              <label for="confirm"><span aria-hidden="true" class="lime-text">> </span>confirm password</label>
               <div class="password-group">
                 <input type="password" id="confirm" name="confirm" autocomplete="new-password" class="password-input" required aria-describedby="confirm-error">
                 <button class="toggle-button" type="button" aria-label="Show password"><img src="assets/images/icon-eye.svg" alt=""></button>
@@ -124,10 +124,10 @@
             </div>
           </form>
         </div>
-        <div class="success-view">
+        <div class="success-view" hidden>
           <img src="assets/images/icon-hex-check.svg" alt="">
           <div class="success-content">
-            <h2 class="outstanding-text" id="success-title"><span aria-hidden="true">// </span>Handshake complete</h2>
+            <h2 class="outstanding-text" id="success-title"><span aria-hidden="true" class="lime-text">// </span>Handshake complete</h2>
             <p class="primary-text">Operator <span class="lime-text" id="success-callsign">""</span> provisioned. Your account is ready.</p>
             <a href="#" class="primary-button login-button">Continue to log in</a>
           </div>

@@ -70,6 +70,10 @@ input, button{
     font: inherit;
 }
 
+.lime-text{
+    color: var(--lime-500);
+}
+
 .main-container{
     max-width: 1440px;
     margin-inline: auto;
@@ -91,6 +95,7 @@ input, button{
     width: 100%;
     max-width: 480px;
     margin-inline: auto;
+    position: relative;
 }
 
 .input-div{
@@ -336,13 +341,37 @@ input[aria-invalid='true']{
 .success-content p{
     margin: 0;
 }
+
+.form-card::before{
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 0;
+    left: 0;
+    border-top:solid 2px var(--lime-500);
+    border-left:solid 2px var(--lime-500);
+    pointer-events: none;
+}
+
+.form-card::after{
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    bottom: 0;
+    right: 0;
+    border-bottom:solid 2px var(--lime-500);
+    border-right:solid 2px var(--lime-500);
+    pointer-events: none;
+}
+
 @media (min-width: 900px){
     .form-column{
         position: relative;
     }
 
     .form-card{
-        position: relative;
         z-index: 1;
         min-height: 724px;
         display: flex;
