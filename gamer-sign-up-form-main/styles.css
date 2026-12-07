@@ -319,6 +319,23 @@ input[aria-invalid='true']{
     background-position: right 48px center;
     padding-right: 80px;
 }
+
+.success-view{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin: auto;
+}
+
+.success-content{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.success-content p{
+    margin: 0;
+}
 @media (min-width: 900px){
     .form-column{
         position: relative;
@@ -327,6 +344,9 @@ input[aria-invalid='true']{
     .form-card{
         position: relative;
         z-index: 1;
+        min-height: 724px;
+        display: flex;
+        flex-direction: column;
     }
     .form-column::before{
         content: "";
