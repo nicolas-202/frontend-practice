@@ -104,7 +104,7 @@ input, button{
     padding: 0;
 }
 
-.text-input{
+.text-input, .password-input{
     background-color: var(--navy-950);
     border: 1px solid var(--neutral-700);
     color: var(--neutral-100);
@@ -303,6 +303,20 @@ input[aria-invalid='true']{
 .checkbox-input-field[aria-invalid='true']:not(:focus-visible){
     outline: 2px solid var(--red-400);
     outline-offset: 2px;
+}
+
+.text-input.is-valid{
+    background-image: url(assets/images/icon-tick-20.svg);
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 40px;
+}
+
+.password-input.is-valid{
+    background-image: url(assets/images/icon-tick-20.svg);
+    background-repeat: no-repeat;
+    background-position: right 48px center;
+    padding-right: 80px;
 }
 @media (min-width: 900px){
     .form-column{
