@@ -403,7 +403,7 @@ a:focus-visible {
     outline-offset: -2px;
 }
 
-input[aria-invalid='true'] {
+.text-input[aria-invalid='true'] {
     border-color: var(--red-400);
 }
 

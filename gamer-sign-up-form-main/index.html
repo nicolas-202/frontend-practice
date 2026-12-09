@@ -90,7 +90,7 @@
               >
               <p class="hint-text" id="callsign-hint">3-20 characters: letters, numbers, _ or -</p>
               <p class="error-text" id="callsign-error" hidden>
-                <img src="assets/images/icon-alert.svg" alt=""> Use at least 3 characters
+                <img src="assets/images/icon-alert.svg" alt=""> <span id="callsignErrorText">Use at least 3 characters</span>
               </p>
             </div>
 
@@ -130,7 +130,7 @@
                 </button>
               </div>
 
-              <div class="progress-container">
+              <div class="progress-container" id="progressBarContainer">
                 <div class="progress-bar info-bar" aria-hidden="true">
                   <div></div>
                   <div></div>
@@ -142,7 +142,7 @@
                   <p class="error-text" id="password-error" hidden>
                     <img src="assets/images/icon-alert.svg" alt=""> Use at least 8 characters
                   </p>
-                  <p class="password-message info-bar" hidden>Weak</p>
+                  <p class="password-message info-bar" id="passwordStrong" hidden>Weak</p>
                 </div>
               </div>
             </div>
